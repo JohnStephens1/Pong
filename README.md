@@ -1,5 +1,7 @@
 # Pong
 
+https://github.com/user-attachments/assets/ba56d8d5-70b0-46c4-af8e-c53197f82684
+
 ## Description
 
 A low-level Pong implementation in Java I wrote way back when.
